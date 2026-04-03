@@ -1,0 +1,100 @@
+[
+  {
+    "id": 1774950070999,
+    "name": "Milk",
+    "category": "Groceries",
+    "expiry": "2026-03-31",
+    "note": "",
+    "added": "2026-03-31"
+  },
+  {
+    "id": 1774950621942,
+    "name": "Silver Earing",
+    "category": "Jewelry",
+    "expiry": "2027-03-31",
+    "purchase_date": "2026-03-31",
+    "note": "",
+    "price": "0",
+    "added": "2026-03-31"
+  },
+  {
+    "id": 1774950702258,
+    "name": "Banana",
+    "category": "Food",
+    "expiry": "2026-04-05",
+    "purchase_date": "2026-03-31",
+    "note": "",
+    "price": "20",
+    "added": "2026-03-31"
+  },
+  {
+    "id": 1774952566542,
+    "name": "Orange",
+    "category": "Food",
+    "expiry": "2026-04-10",
+    "purchase_date": "2026-03-31",
+    "note": "",
+    "price": "0",
+    "added": "2026-03-31"
+  },
+  {
+    "id": 1774954617106,
+    "name": "egg",
+    "category": "Food",
+    "expiry": "2026-04-21",
+    "purchase_date": "2026-03-31",
+    "note": "",
+    "price": "0",
+    "added": "2026-03-31"
+  },
+  {
+    "id": 1774955825355,
+    "name": "cheese",
+    "category": "Food",
+    "expiry": "2026-03-30",
+    "purchase_date": "2026-03-16",
+    "note": "",
+    "price": "0",
+    "added": "2026-03-31"
+  },
+  {
+    "id": 1774972061509,
+    "name": "Banana",
+    "category": "Food",
+    "expiry": "2026-03-29",
+    "purchase_date": "2026-03-24",
+    "note": "",
+    "price": "0",
+    "added": "2026-03-31"
+  },
+  {
+    "id": 1775057253329,
+    "name": "Mosturise",
+    "category": "Cosmetics",
+    "expiry": "2027-04-01",
+    "purchase_date": "2026-04-01",
+    "note": "",
+    "price": "0",
+    "added": "2026-04-01"
+  },
+  {
+    "id": 1775057271615,
+    "name": "lipstick",
+    "category": "Cosmetics",
+    "expiry": "2027-04-01",
+    "purchase_date": "2026-04-01",
+    "note": "",
+    "price": "0",
+    "added": "2026-04-01"
+  },
+  {
+    "id": 1775098587313,
+    "name": "dudh",
+    "category": "Food",
+    "expiry": "2026-04-05",
+    "purchase_date": "2026-04-02",
+    "note": "",
+    "price": "0",
+    "added": "2026-04-02"
+  }
+]
